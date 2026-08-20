@@ -2,3 +2,13 @@ body{
     background-color: red;
     color: white;
 }
+
+.mascote {
+    display: flex;
+}
+
+.mascote div{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
