@@ -1,1 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.topo {
+    text-align: center;
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.topo h1 {
+    margin-bottom: 5px;
+}
+
+.foto {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.foto img {
+    width: 70%;
+    border-radius: 8px;
+}
+
+.texto {
+    padding: 15px;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.texto h2 {
+    color: #2e7d32;
+}
+
+.curiosidade {
+    padding: 15px;
+    background-color: #dcedc8;
+    border-radius: 8px;
+}
+
+.curiosidade h2 {
+    color: #33691e;
+}
 
