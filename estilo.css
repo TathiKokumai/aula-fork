@@ -1,1 +1,10 @@
+.centro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #300A6E;
+    background-color: #2ECC71;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
 
