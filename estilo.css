@@ -1,1 +1,45 @@
+body{
+    background-color: red;
+    color: white;
+}
 
+.mascote {
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.mascote:hover .doidao{
+    opacity: 1;
+}
+.mascote:hover .normal{
+    opacity: 0;
+}
+
+.mascote:hover .texto-normal{
+    display: none;
+}
+
+.mascote:hover .texto-hover-texto{
+    display: inline ;
+}
+
+.mascote div{
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.doidao{
+    opacity: 0;
+    position: absolute;
+}
+
+
+.texto-hover {
+    position: relative;
+}
+
+.texto-hover-texto {
+    display: none;
+}
