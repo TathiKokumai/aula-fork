@@ -6,15 +6,22 @@
     background-color: #2ECC71;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 30px;
+    border: 5px solid #1E3A6D;
 }
 
 .corpo {
     color: #1E3A6D;
     font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .fim {
     color: #300A6E;
     font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
