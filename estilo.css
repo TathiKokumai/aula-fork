@@ -1,1 +1,17 @@
+* {
+    font-family: system-ui;
+}
 
+header {
+    color: red;
+    text-align: center;
+}
+
+section {
+    color: rgb(94, 16, 16);
+}
+
+footer {
+    color: red;
+    text-align: center;
+}
