@@ -4,12 +4,13 @@ body {
 
 h1 {
     font-size: 300%;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 header {
     background-color: rgb(3, 56, 56);
     padding: 0px;
+    border: solid, white, 2px;
 }
 .cabeçalho {
     text-align: center;
@@ -19,13 +20,32 @@ header {
     font-size: larger;
 }
 
-h2 {
-    text-align: left;
-}
-
 .primeira {
     text-align: left;
     color: rgb(172, 255, 227);
     background-color: black;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+}
+
+.segunda {
+    text-align: left;
+    color: rgb(172, 255, 227);
+    background-color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+}
+
+h2 {
+    text-align: center;
+}
+
+main {
+    justify-items: center;
+}
+
+footer {
+    color: antiquewhite;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 150px;
 }
